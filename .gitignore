@@ -1,3 +1,26 @@
-debug.log
+# Dependencies
+/node_modules
+/.pnpm-store
+
+# Next.js
+/.next/
+/out/
+next-env.d.ts
+
+# Env
+.env
+.env*.local
+
+# Testing
+/coverage
+/playwright-report/
+/test-results/
+
+# Debug
+npm-debug.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# OS
 .DS_Store
 Thumbs.db

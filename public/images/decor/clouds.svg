@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 110" preserveAspectRatio="none" fill="none">
+  <!-- Soft pastel blush cloud layer behind -->
+  <path
+    d="M0 110V62C42 36 96 34 140 56C184 22 248 20 296 52C342 26 408 30 452 60C508 24 584 24 636 58C688 30 756 28 806 56C856 18 934 16 986 50C1040 24 1112 28 1158 58C1210 22 1286 18 1340 48C1378 30 1412 32 1440 48V110H0Z"
+    fill="#FBE1D3"
+    opacity="0.72"
+  />
+  <!-- Foreground cream scalloped clouds blending into page background -->
+  <path
+    d="M0 110V78C48 54 112 58 156 82C204 44 282 46 330 80C382 48 456 50 506 82C558 52 630 50 682 78C736 42 820 44 872 80C928 48 1004 50 1054 80C1110 46 1190 48 1242 78C1294 50 1372 48 1440 74V110H0Z"
+    fill="#FBF4EA"
+  />
+</svg>

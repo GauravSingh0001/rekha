@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="48" height="48" fill="none">
+  <g fill="#C6634B">
+    <!-- Top inner toes -->
+    <ellipse cx="24" cy="19" rx="6.2" ry="8.4" transform="rotate(-14 24 19)" />
+    <ellipse cx="40" cy="19" rx="6.2" ry="8.4" transform="rotate(14 40 19)" />
+    <!-- Outer toes -->
+    <ellipse cx="12.5" cy="31" rx="5.5" ry="7.4" transform="rotate(-32 12.5 31)" />
+    <ellipse cx="51.5" cy="31" rx="5.5" ry="7.4" transform="rotate(32 51.5 31)" />
+    <!-- Main pad (subtle heart-like arch) -->
+    <path d="M32 30.5c-8.2 0-16.5 7.2-16.5 15.1 0 5.4 4.1 8.9 9.5 8.9 3.1 0 4.8-1.4 7-1.4s3.9 1.4 7 1.4c5.4 0 9.5-3.5 9.5-8.9 0-7.9-8.3-15.1-16.5-15.1Z" />
+  </g>
+</svg>
